@@ -1,0 +1,6 @@
+*.o
+*.a
+simplify
+
+compile_commands.json
+.cache/
